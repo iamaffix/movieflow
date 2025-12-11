@@ -1,0 +1,7 @@
+npx create-expo-app@latest
+ -give app name
+
+npx expo start or npm run web , npm run android too.
+
+for styling we are using native wind
+npm install nativewind tailwindcss react-native-reanimated react-native-safe-area-context
